@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.csproj.user
+
+# Build
+bin/
+obj/
+
+# Logs
+Logs/
+
+# User-specific
+*.user
+*.suo
+*.vscode/
